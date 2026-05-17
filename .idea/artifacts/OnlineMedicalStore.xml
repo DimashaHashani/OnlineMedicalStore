@@ -1,0 +1,13 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" build-on-make="true" name="OnlineMedicalStore">
+    <output-path>$PROJECT_DIR$/out/artifacts/OnlineMedicalStore</output-path>
+    <root id="root">
+      <element id="dir-copy" path="$PROJECT_DIR$/src/main/webapp" />
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="OnlineMedicalStore" />
+        </element>
+      </element>
+    </root>
+  </artifact>
+</component>
