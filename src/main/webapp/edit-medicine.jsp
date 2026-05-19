@@ -30,8 +30,10 @@
 <div class="page-shell">
   <div class="topbar">
     <div class="brand">
-      <div class="brand-mark"></div>
-      <div>Online Medical Store</div>
+      <div class="brand-mark">
+        <img src="<%= request.getContextPath() %>/images/logo.png" alt="Medical Store" />
+      </div>
+      <div>Edit Medicine</div>
     </div>
     <div class="nav-links">
       <a href="dashboard.jsp">Dashboard</a>
@@ -44,7 +46,7 @@
     <div class="hero-card">
       <div>
         <h1>Edit Medicine</h1>
-        <p>Update only what changed.</p>
+        <p>Update stock and pricing fields carefully to keep records accurate.</p>
       </div>
       <div class="page-actions">
         <a class="btn-secondary" href="medicines">Back to list</a>

@@ -21,7 +21,9 @@
 <div class="page-shell">
     <div class="topbar">
         <div class="brand">
-            <div class="brand-mark"></div>
+            <div class="brand-mark">
+                <img src="<%= request.getContextPath() %>/images/logo.png" alt="Medical Store" />
+            </div>
             <div>Online Medical Store</div>
         </div>
         <div class="nav-links">
@@ -35,7 +37,7 @@
         <div class="hero-card">
             <div>
                 <h1>Medicine List</h1>
-                <p>Focused list view with only the details that matter.</p>
+                <p>Browse available medicines with category, stock quantity, and pricing details.</p>
             </div>
             <% if (user != null && "admin".equalsIgnoreCase(user.getRole())) { %>
             <div class="page-actions">

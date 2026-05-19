@@ -12,7 +12,7 @@
     <nav class="navbar">
         <div class="navbar-container">
             <div class="navbar-brand">
-                <div class="navbar-brand-icon">💊</div>
+                <img src="<%= request.getContextPath() %>/images/logo.png" alt="Medical Store" class="navbar-logo" />
                 <span>Medical Store</span>
             </div>
             <ul class="navbar-menu">
@@ -26,7 +26,7 @@
         <div class="auth-card">
             <div class="auth-header">
                 <h1>Create Account</h1>
-                <p>Join our medical store community today</p>
+                <p>Register to order medicines and manage your pharmacy profile easily.</p>
             </div>
 
             <!-- Display Error Message -->

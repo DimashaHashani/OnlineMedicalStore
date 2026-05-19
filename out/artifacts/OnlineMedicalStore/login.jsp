@@ -12,7 +12,7 @@
     <nav class="navbar">
         <div class="navbar-container">
             <div class="navbar-brand">
-                <div class="navbar-brand-icon">💊</div>
+                <img src="<%= request.getContextPath() %>/images/logo.png" alt="Medical Store" class="navbar-logo" />
                 <span>Medical Store</span>
             </div>
             <ul class="navbar-menu">
@@ -68,7 +68,7 @@
             </div>
 
             <!-- Demo Credentials Info -->
-            <div style="background-color: var(--neutral-light); padding: 1rem; border-radius: 6px; margin-top: 1.5rem; text-align: center; font-size: 0.9rem;">
+            <div class="demo-credentials">
                 <p style="margin: 0; color: var(--text-secondary);"><strong>Demo Admin Credentials:</strong></p>
                 <p style="margin: 0.25rem 0 0 0; color: var(--text-secondary);">Email: <strong>admin@gmail.com</strong></p>
                 <p style="margin: 0.25rem 0 0 0; color: var(--text-secondary);">Password: <strong>admin123</strong></p>

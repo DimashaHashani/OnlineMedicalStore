@@ -1,0 +1,3 @@
+U001|Admin|admin@gmail.com|admin123|admin
+U002|dima|scdrai681@gmail.com|12345|customer
+U003|dima|dima@gmail.com|1234|customer
