@@ -15,7 +15,18 @@ public class MedicineListServlet extends HttpServlet {
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
 
+        String q = request.getParameter("q");
         List<Medicine> medicines = medicineService.getAllMedicines();
+        if (q != null && !q.trim().isEmpty()) {
+            String query = q.trim().toLowerCase();
+            medicines.removeIf(m -> {
+                String name = m.getName() != null ? m.getName().toLowerCase() : "";
+                String category = m.getCategory() != null ? m.getCategory().toLowerCase() : "";
+                return !(name.contains(query) || category.contains(query));
+            });
+            request.setAttribute("q", q);
+        }
+
         request.setAttribute("medicines", medicines);
         request.getRequestDispatcher("medicines.jsp").forward(request, response);
     }

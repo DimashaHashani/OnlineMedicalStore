@@ -64,7 +64,11 @@
                     </div>
                     <div>
                         <label for="category">Category</label>
-                        <input id="category" type="text" name="category" placeholder="e.g. Tablet" required />
+                        <select id="category" name="category" required>
+                            <option value="">-- Select Category --</option>
+                            <option value="Tablet">Tablet</option>
+                            <option value="Syrup">Syrup</option>
+                        </select>
                     </div>
                     <div>
                         <label for="price">Price</label>

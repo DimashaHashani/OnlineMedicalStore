@@ -39,11 +39,17 @@
                 <h1>Medicine List</h1>
                 <p>Browse available medicines with category, stock quantity, and pricing details.</p>
             </div>
-            <% if (user != null && "admin".equalsIgnoreCase(user.getRole())) { %>
-            <div class="page-actions">
-                <a class="btn-primary" href="add-medicine.jsp">Add Medicine</a>
+            <div style="display:flex; gap:12px; align-items:center;">
+                <form action="<%= request.getContextPath() %>/medicines" method="get" class="search-form" style="display:flex; gap:8px; align-items:center;">
+                    <input type="search" name="q" placeholder="Search medicines or category" value="<%= request.getAttribute("q") != null ? request.getAttribute("q") : "" %>" style="padding:10px 12px; border-radius:10px; border:1px solid #d1fae5;" />
+                    <button class="btn-secondary" type="submit">Search</button>
+                </form>
+                <% if (user != null && "admin".equalsIgnoreCase(user.getRole())) { %>
+                <div class="page-actions">
+                    <a class="btn-primary" href="add-medicine.jsp">Add Medicine</a>
+                </div>
+                <% } %>
             </div>
-            <% } %>
         </div>
 
         <div class="panel">

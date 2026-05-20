@@ -1,1 +1,6 @@
 M001|vitamin C|tablet|34.0|123|
+M002|panedine|tablet|20.0|10000|kwbcjwdnc
+M003|piritone|tablet|45.5|2000|jjzskb
+M004|oral suspensions|syrup|570.0|300|ndjvnjd kjahnfij qjdioqjodp
+M005|Pepto-Bismol|syrup|1975.0|17|fnkej
+M006|Ondansetron|Syrup|3570.0|58|ghd
